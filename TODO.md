@@ -1,0 +1,5 @@
+- Create project template
+- Setup Swagger
+- Create a docker image for this
+- Figure out how to connect this to a db
+- Think of initial routes 
