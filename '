@@ -1,0 +1,18 @@
+## About this project 
+
+This project is meant to be basically a Sandbox for exploring different parts of the development and deployment of APIs. A lot of the decisions made here will be based on my current professional context, so not everything wil use the most up to date technologies or follow the most optimal way to do things.
+For the sake of having a general direction, this API will structured to serve a theoretical e-commerce website.
+I will, however, try to establish some conventions and guidelines for myself in order to define at least some sort of conceptual integrity for this architecture. Those will be listed in the next section 
+
+## Main principles and conventions
+
+- The development lifecycle should follow something similar to Trunk Based Development.
+- The API should be easily accesible through docker images 
+- A pipeline should run the tests, build the project and generate a new image after each PR completion
+- All features should be tested
+- 
+
+## Roadmap
+
+This will be an initial roadmap to guide the development of this project. Please note that, as things progress, the directions and priorities here can change.
+
